@@ -1,0 +1,31 @@
+# HTTPS CONNECT Proxy Gateway Configuration
+
+# Listen address (single or multiple)
+# Examples:
+#   listen: ":8080"
+#   listen:
+#     - "127.0.0.1:8080"
+#     - "192.168.1.100:8080"
+listen: ":8080"
+
+# Log level: debug, info, warn, error
+log_level: "info"
+
+# MySQL database configuration
+mysql:
+  host: "127.0.0.1"
+  port: 3306
+  user: "proxy_user"
+  password: "your_password"
+  database: "proxy_db"
+  # Connection pool config
+  max_open_conns: 25
+  max_idle_conns: 5
+  conn_max_lifetime: 300  # seconds
+
+# Auth cache configuration
+auth_cache_ttl: 60  # Cache TTL (seconds)
+
+# Proxy configuration
+proxy:
+  buffer_size: "32kb"  # Relay buffer size, support: 32kb, 1mb, 65536
