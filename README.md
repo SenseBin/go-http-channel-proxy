@@ -172,6 +172,13 @@ mysql:
 auth_cache_ttl: 60  # Auth cache TTL (seconds)
 ```
 
+### Proxy Buffer Size
+
+```yaml
+proxy:
+  buffer_size: "32kb"  # Relay buffer size, support: 32kb, 1mb, 65536
+```
+
 ## Integration with OpenResty
 
 Recommended architecture:

@@ -172,6 +172,13 @@ mysql:
 auth_cache_ttl: 60  # 鉴权缓存 TTL（秒）
 ```
 
+### 代理缓冲区大小
+
+```yaml
+proxy:
+  buffer_size: "32kb"  # 中继缓冲区大小，支持: 32kb, 1mb, 65536
+```
+
 ## 与 OpenResty 配合
 
 推荐架构：
@@ -209,7 +216,7 @@ server {
 
 1. 密码以 bcrypt 哈希存储在 MySQL 中
 2. 高频透传阶段不打印日志，适合生产环境
-3. 内存占用约 50-100 连接 20-30MB
+3. 50-100 连接内存占用约 20-30MB
 
 ## License
 
